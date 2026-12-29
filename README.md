@@ -2,7 +2,7 @@
 
 I build local-first tools for AI and automation, and apps for iPhone and iPad.
 
-**[borednyc.com](https://borednyc.com)** · **[Human Error studio](https://josephkehan-prog.github.io/human-error/)**
+**[dev.borednyc.com](https://dev.borednyc.com)** · **[Human Error studio](https://josephkehan-prog.github.io/human-error/)**
 
 ## Apps
 
