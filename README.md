@@ -20,11 +20,11 @@ Selected merged pull requests:
 
 | Project | Language | Contribution |
 | --- | --- | --- |
-| [n0-computer/iroh](https://github.com/n0-computer/iroh) | Rust | [Routed network-report HTTP probes through the configured proxy](https://github.com/n0-computer/iroh/pull/4463) |
-| [maziyarpanahi/openmed](https://github.com/maziyarpanahi/openmed) | Python | [Added RTF text extraction with a character-offset map](https://github.com/maziyarpanahi/openmed/pull/2107) |
-| [usekaneo/kaneo](https://github.com/usekaneo/kaneo) | TypeScript | [Fixed sign-up for invited users when registration is closed](https://github.com/usekaneo/kaneo/pull/1477) |
-| [KnockOutEZ/wigolo](https://github.com/KnockOutEZ/wigolo) | TypeScript | [Fixed cache expiry that shifted with the host time zone](https://github.com/KnockOutEZ/wigolo/pull/209) |
-| [dottxt-ai/outlines](https://github.com/dottxt-ai/outlines) | Python | [Added IBAN and BIC types for structured output](https://github.com/dottxt-ai/outlines/pull/1979) |
+| iroh | Rust | [Routed network-report HTTP probes through the configured proxy](https://github.com/n0-computer/iroh/pull/4463) |
+| openmed | Python | [Added RTF text extraction with a character-offset map](https://github.com/maziyarpanahi/openmed/pull/2107) |
+| kaneo | TypeScript | [Fixed sign-up for invited users when registration is closed](https://github.com/usekaneo/kaneo/pull/1477) |
+| wigolo | TypeScript | [Fixed cache expiry that shifted with the host time zone](https://github.com/KnockOutEZ/wigolo/pull/209) |
+| outlines | Python | [Added IBAN and BIC types for structured output](https://github.com/dottxt-ai/outlines/pull/1979) |
 
 [All merged pull requests](https://github.com/search?q=author%3Ajosephkehan-prog+is%3Apr+is%3Amerged+-user%3Ajosephkehan-prog&type=pullrequests)
 
