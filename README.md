@@ -36,7 +36,3 @@ These apps are for iPhone and iPad. None is on the App Store yet.
 - **[Lesson Notes](https://josephkehan-prog.github.io/human-error/lesson-notes/)**: a handwriting whiteboard for lesson prep, with one file for each board
 - **[Number Keyboard](https://josephkehan-prog.github.io/human-error/numeric-keyboard/)**: a number pad that works in any app
 - **[Wavelength](https://josephkehan-prog.github.io/human-error/wavelength/)**: an RSS reader that syncs through iCloud, FreshRSS or Miniflux
-
-## Projects
-
-- **[Shoebox](https://github.com/josephkehan-prog/shoebox)**: illustrated paper-cutout scenes that teach vocabulary to K-5 English learners ([live demo](https://josephkehan-prog.github.io/shoebox/))
