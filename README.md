@@ -27,12 +27,3 @@ Selected merged pull requests:
 | outlines | Python | [Added IBAN and BIC types for structured output](https://github.com/dottxt-ai/outlines/pull/1979) |
 
 [All merged pull requests](https://github.com/search?q=author%3Ajosephkehan-prog+is%3Apr+is%3Amerged+-user%3Ajosephkehan-prog&type=pullrequests)
-
-## Apps in development
-
-These apps are for iPhone and iPad. None is on the App Store yet.
-
-- **[Whiteboard](https://josephkehan-prog.github.io/human-error/whiteboard/)**: sketches, diagrams and mind maps, saved as plain Excalidraw files
-- **[Lesson Notes](https://josephkehan-prog.github.io/human-error/lesson-notes/)**: a handwriting whiteboard for lesson prep, with one file for each board
-- **[Number Keyboard](https://josephkehan-prog.github.io/human-error/numeric-keyboard/)**: a number pad that works in any app
-- **[Wavelength](https://josephkehan-prog.github.io/human-error/wavelength/)**: an RSS reader that syncs through iCloud, FreshRSS or Miniflux
