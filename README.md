@@ -1,24 +1,32 @@
-<img src="assets/header.svg" alt="BoredinNYC: local-first tools, and iPhone and iPad apps in Swift" width="100%">
+# BoredinNYC
 
-I build local-first tools for AI and automation, and apps for iPhone and iPad.
+I build native iPhone and iPad apps in Swift, and I contribute fixes and features to open-source developer tools. My focus is local-first software: it runs on your device, and your data stays in files you own.
 
-**[dev.borednyc.com](https://dev.borednyc.com)** · **[Human Error studio](https://josephkehan-prog.github.io/human-error/)**
+[Website](https://dev.borednyc.com) · [Human Error, my app studio](https://josephkehan-prog.github.io/human-error/)
 
-## Apps
+## Open-source contributions
 
-| App | What it does |
-| --- | --- |
-| [Number Keyboard - Digits](https://josephkehan-prog.github.io/human-error/numeric-keyboard/) | A number pad for any app |
-| [Whiteboard - Draw & Mind Map](https://josephkehan-prog.github.io/human-error/whiteboard/) | Sketches and mind maps that stay plain files |
-| [Lesson Notes](https://josephkehan-prog.github.io/human-error/lesson-notes/) | A handwriting whiteboard for lesson prep |
-| [Wavelength](https://josephkehan-prog.github.io/human-error/wavelength/) | An RSS reader |
+Selected merged pull requests:
 
-## Open source
+| Project | Language | Contribution |
+| --- | --- | --- |
+| [n0-computer/iroh](https://github.com/n0-computer/iroh) | Rust | [Routed network-report HTTP probes through the configured proxy](https://github.com/n0-computer/iroh/pull/4463) |
+| [maziyarpanahi/openmed](https://github.com/maziyarpanahi/openmed) | Python | [Added RTF text extraction with a character-offset map](https://github.com/maziyarpanahi/openmed/pull/2107) |
+| [usekaneo/kaneo](https://github.com/usekaneo/kaneo) | TypeScript | [Fixed sign-up for invited users when registration is closed](https://github.com/usekaneo/kaneo/pull/1477) |
+| [KnockOutEZ/wigolo](https://github.com/KnockOutEZ/wigolo) | TypeScript | [Fixed cache expiry that shifted with the host time zone](https://github.com/KnockOutEZ/wigolo/pull/209) |
+| [dottxt-ai/outlines](https://github.com/dottxt-ai/outlines) | Python | [Added IBAN and BIC types for structured output](https://github.com/dottxt-ai/outlines/pull/1979) |
 
-[**shoebox**](https://github.com/josephkehan-prog/shoebox): paper-cutout scenes that teach K-5 English learners vocabulary. [Try it](https://josephkehan-prog.github.io/shoebox/)
+[All merged pull requests](https://github.com/search?q=author%3Ajosephkehan-prog+is%3Apr+is%3Amerged+-user%3Ajosephkehan-prog&type=pullrequests)
 
-## How I build
+## Apps in development
 
-- Local by default
-- Clear permissions and honest failure modes
-- Useful tools without another subscription
+These apps are for iPhone and iPad. None is on the App Store yet.
+
+- **[Whiteboard](https://josephkehan-prog.github.io/human-error/whiteboard/)**: sketches, diagrams and mind maps, saved as plain Excalidraw files
+- **[Lesson Notes](https://josephkehan-prog.github.io/human-error/lesson-notes/)**: a handwriting whiteboard for lesson prep, with one file for each board
+- **[Number Keyboard](https://josephkehan-prog.github.io/human-error/numeric-keyboard/)**: a number pad that works in any app
+- **[Wavelength](https://josephkehan-prog.github.io/human-error/wavelength/)**: an RSS reader that syncs through iCloud, FreshRSS or Miniflux
+
+## Projects
+
+- **[Shoebox](https://github.com/josephkehan-prog/shoebox)**: illustrated paper-cutout scenes that teach vocabulary to K-5 English learners ([live demo](https://josephkehan-prog.github.io/shoebox/))
