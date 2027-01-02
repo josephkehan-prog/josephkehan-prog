@@ -7,6 +7,13 @@ I build native iPhone and iPad apps in Swift, and I contribute fixes and feature
 
 [Website](https://dev.borednyc.com) · [Human Error, my app studio](https://josephkehan-prog.github.io/human-error/)
 
+## Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
+  <img src="assets/activity-light.svg" alt="Merged pull requests to other projects, projects helped, and a graph of public contributions over the last 40 weeks" width="100%">
+</picture>
+
 ## Open-source contributions
 
 Selected merged pull requests:

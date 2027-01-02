@@ -1,0 +1,48 @@
+name: Update activity card
+
+on:
+  schedule:
+    - cron: "17 9 * * *"
+  workflow_dispatch:
+  push:
+    paths: [scripts/activity.jq, .github/workflows/activity.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: activity-${{ github.ref }}
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Render
+        env:
+          # The workflow token cannot read private repositories, so only public activity is shown.
+          GH_TOKEN: ${{ github.token }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          gh api graphql -f login="$OWNER" \
+            -f search="author:$OWNER is:pr is:merged is:public -user:$OWNER" \
+            -f query='query($login: String!, $search: String!) {
+              user(login: $login) { contributionsCollection { contributionCalendar { weeks {
+                contributionDays { contributionCount contributionLevel weekday } } } } }
+              search(query: $search, type: ISSUE, first: 100) { issueCount nodes {
+                ... on PullRequest { repository { nameWithOwner primaryLanguage { name } } } } }
+            }' > "$RUNNER_TEMP/activity.json"
+          for theme in dark light; do
+            jq -er --arg theme "$theme" -f scripts/activity.jq "$RUNNER_TEMP/activity.json" > "$RUNNER_TEMP/$theme.svg"
+            xmllint --noout "$RUNNER_TEMP/$theme.svg" 2>/dev/null || python3 -c 'import sys, xml.dom.minidom as m; m.parse(sys.argv[1])' "$RUNNER_TEMP/$theme.svg"
+            mv "$RUNNER_TEMP/$theme.svg" "assets/activity-$theme.svg"
+          done
+      - name: Commit if changed
+        run: |
+          git add assets
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: update activity card"
+          git push
